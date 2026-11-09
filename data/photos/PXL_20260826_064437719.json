@@ -1,0 +1,38 @@
+{
+  "original": "PXL_20260826_064437719.jpg",
+  "original_sha256": "b8c664e03f32cb93f1b38ec29ead811adba9bf49b22391fcfe1c9268c163ea89",
+  "taken_on": "2026-08-26",
+  "site": {
+    "site_code": "CHS0012",
+    "street_address": "40-42 Clapham High Street, London",
+    "postcode": "SW4 7UR",
+    "notes": "Address and former Apex Cycles identity supplied by the project owner on 2026-11-09. Apex reportedly closed in late 2024 or early 2025; neither a precise day nor a single year is established. The address range is treated as one photographed frontage, without inferring an earlier split or merger. Camera GPS is not used as a verified coordinate of the premises."
+  },
+  "unit": {
+    "unit_code": "CHS0012-U01",
+    "label": "Shopfront at 40-42 Clapham High Street",
+    "frontage_notes": "The same black Zakurah fascia above exposed glazed panels, with fitness and wellness window graphics, a membership QR code, and outdoor tables and chairs behind a fabric barrier. No change to the physical unit's extent is established."
+  },
+  "business": {
+    "name": "Zakurah",
+    "normalised_name": "zakurah",
+    "type": "Fitness and wellness centre",
+    "is_chain": 0,
+    "website": "https://www.zakurah.com/",
+    "notes": "The project owner reports that Zakurah appeared ready to open for months but finally opened in late July 2026. Its August window graphics describe a fitness and wellness space offering HIIT, strength, boxing, martial arts, yoga, Pilates, a cafe bar and events, and display www.zakurah.com and @zakurah_london. The website is transcribed from the photograph, not independently checked. No wider chain operation has been established; is_chain retains the default of 0."
+  },
+  "observation": {
+    "status": "occupied",
+    "name_as_displayed": "zakurah",
+    "confidence": "high",
+    "observer": null,
+    "notes": "The owner reports that Zakurah opened in late July 2026, before this August photograph. Window graphics advertise the fitness and wellness offering, memberships and timetable; outdoor tables and chairs are present. Occupied records the established trading business without asserting that customers were being served at the early-morning EXIF time."
+  },
+  "occupancy_notes": "Zakurah first documented trading in the photographic archive on 2026-08-26. The owner's reported late-July opening is retained separately at month precision, without choosing an exact day. The prior opening-soon period ends at its last observed date in April, leaving the intervening period undetermined by photographs; valid_from remains the new observation date, not an asserted opening date.",
+  "photo": {
+    "source_url": null,
+    "attribution": null,
+    "caption": "Zakurah at 40-42 Clapham High Street, London SW4 7UR, photographed on 26 August 2026 after its reported opening in late July. Fitness and wellness window graphics advertise classes, a cafe bar and events, with outdoor seating in front of the former Apex Cycles premises.",
+    "notes": "EXIF DateTimeOriginal is 2026:08:26 07:44:37 with OffsetTimeOriginal +01:00; the filename reflects the UTC time. The project owner supplies the address and reports that the business opened in late July 2026 after a prolonged pre-opening period. The original is retained unchanged. Photographer credit and a post URL for this photograph have not been supplied."
+  }
+}

@@ -13,7 +13,9 @@ The folders track the state of the originals; they are not the public image path
 
 The street-sign photograph used as the project's social avatar is stored separately at [`docs/images/clapham-high-street-sign.jpg`](../docs/images/clapham-high-street-sign.jpg), renamed from `PXL_20260325_090616630.jpg`. It is a branding asset and does not need a shopfront database record.
 
-The processed archive includes Pure Vintage and Tony Voyage at 7 Clapham High Street, Dentons Catering Equipment at 2-4, the former Bubba Oasis venue at 44-48, Elements Sushi at 80, Fruit & More at 86-90, The Rattlin' Bog at 4 Clapham Common South Side, and a shared photograph of Jeannette Fashions at 22 and Elvira Graham at 20 Clapham High Street. Reviewed metadata is retained in [`data/photos/`](../data/photos/). Originals still in `incoming/` await ingestion. Using a photograph as a reference for the watercolour artwork does not ingest it into the photographic archive.
+The processed archive includes Pure Vintage and Tony Voyage at 7 Clapham High Street, Dentons Catering Equipment at 2-4, the former Bubba Oasis venue at 44-48, Elements Sushi at 80, Fruit & More at 86-90, The Rattlin' Bog at 4 Clapham Common South Side, and a shared photograph of Jeannette Fashions at 22 and Elvira Graham at 20 Clapham High Street. It also includes preparations for GAIL's bakery at the former TSB premises, 13 Clapham Common South Side, photographed on 9 November 2026, the change from closed Game Nation in July to Red Nine in October at 74 Clapham High Street, and the newly opened Brew & Barrel at 16 Clapham Common South Side. Reviewed metadata is retained in [`data/photos/`](../data/photos/). Originals still in `incoming/` await ingestion. Using a photograph as a reference for the watercolour artwork does not ingest it into the photographic archive.
+
+Zakurah at 40-42 Clapham High Street is documented twice: before opening in April 2026 and trading in August, following its reported late-July opening. Both photographs belong to the same unit and appear together in its gallery.
 
 ## Pilot importer
 

@@ -3,6 +3,64 @@
   "image_base": "/images/",
   "shopfronts": [
     {
+      "unit_code": "CHS0012-U01",
+      "reported_events": [
+        {
+          "date": "2026-07",
+          "title": "Zakurah: reported opening",
+          "description": "The project owner reports that Zakurah finally opened in late July 2026 after appearing ready to open for several months. The exact opening day is not established."
+        },
+        {
+          "date": "2026-11-09",
+          "title": "Apex Cycles: earlier closure reported",
+          "description": "The project owner identifies Apex Cycles as the previous occupant and reports that it closed in late 2024 or early 2025. Neither an exact day nor a single closure year is established. This is the date of the owner's report, not the closure date."
+        }
+      ]
+    },
+    {
+      "unit_code": "CHS0011-U01",
+      "reported_events": [
+        {
+          "date": "2026-11",
+          "title": "Brickwood Cafe: closure reported",
+          "description": "The project owner reports that Brickwood Cafe closed here on 1 or 2 November 2026. The exact final trading day is uncertain between those two dates."
+        },
+        {
+          "date": "2026-11-06",
+          "title": "Brew & Barrel: reported opening",
+          "description": "The project owner reports that Brew & Barrel opened on Friday 6 November 2026, succeeding Brickwood Cafe. This historical opening date is owner-reported; the first photograph in the archive was taken on 9 November."
+        }
+      ]
+    },
+    {
+      "unit_code": "CHS0010-U01",
+      "confirmed_closures": [
+        {
+          "business_normalised_name": "game nation",
+          "observed_on": "2026-07-02"
+        }
+      ]
+    },
+    {
+      "unit_code": "CHS0009-U01",
+      "sourced_events": [
+        {
+          "date": "2024-09-12",
+          "title": "TSB: Clapham branch closure",
+          "description": "TSB lists 12 September 2024 as the closure date of its Clapham branch. The bank used the address 12-13 South Side, SW4 7AD; the project owner identifies this photographed frontage as 13 Clapham Common South Side.",
+          "source_url": "https://www.tsb.co.uk/investors/our-branches.html",
+          "source_label": "TSB's branch closure list"
+        }
+      ],
+      "reported_events": [
+        {
+          "date": "2026-12-20",
+          "title": "GAIL's: planned opening",
+          "description": "The project owner reports that GAIL's bakery is due to open here on 20 December 2026. This is a planned date, not a confirmed opening or evidence that the bakery was trading when photographed."
+        }
+      ]
+    },
+    {
       "unit_code": "CHS0001-U01",
       "confirmed_closures": [
         {

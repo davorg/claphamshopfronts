@@ -1,0 +1,38 @@
+{
+  "original": "PXL_20260702_065331316.jpg",
+  "original_sha256": "8ad1d12d9e1f3c71d1f6ee346d32021c8fcdbd76219709ad42c7dcf2740a6977",
+  "taken_on": "2026-07-02",
+  "site": {
+    "site_code": "CHS0010",
+    "street_address": "74 Clapham High Street, London",
+    "postcode": "SW4 7UR",
+    "notes": "Address and postcode supplied by the project owner. This July photograph and PXL_20261030_085632357.jpg show the same frontage; number 74 is visible in the October image. Camera GPS is not used as a verified coordinate of the premises."
+  },
+  "unit": {
+    "unit_code": "CHS0010-U01",
+    "label": "Shopfront at 74 Clapham High Street",
+    "frontage_notes": "A blue-framed frontage with glazed windows and a central entrance. The fascia is covered with bare plywood, and Game Nation closure notices are displayed in both windows. The October image shows a replacement fascia and decoration at the same address; no split or merger of the unit is established. valid_from records the first observed configuration in this archive, not the unit's construction or the venue's opening."
+  },
+  "business": {
+    "name": "Game Nation",
+    "normalised_name": "game nation",
+    "type": "Slots gaming venue",
+    "is_chain": 1,
+    "website": null,
+    "notes": "The project owner confirms Game Nation had closed when photographed on 2026-07-02. Branded notices state that the venue is closed and advertise other Game Nation venues, supporting is_chain = 1. The exact final trading day and an official web profile for this location have not been supplied or independently established. The photograph's casino-slots branding identifies the kind of venue without establishing a regulatory licence category."
+  },
+  "observation": {
+    "status": "vacant",
+    "name_as_displayed": "GAME NATION",
+    "confidence": "high",
+    "observer": null,
+    "notes": "The project owner confirms closure by this date. The Game Nation identity comes from the branded closure notices and retained glass decoration; the fascia itself has been removed or covered. Vacancy records the closed venue on the photograph date, not an exact closure day."
+  },
+  "occupancy_notes": "Vacancy documented on 2026-07-02 after Game Nation's closure. The observation identifies the former business independently of the vacant occupancy. The exact closure date and start of vacancy are unknown; no unphotographed historical period is invented. A later photograph records Red Nine at the same unit.",
+  "photo": {
+    "source_url": null,
+    "attribution": null,
+    "caption": "The closed Game Nation slots gaming venue at 74 Clapham High Street, London SW4 7UR, photographed on 2 July 2026. Bare plywood covers the fascia above the blue-framed shopfront, and branded notices in both windows announce the closure.",
+    "notes": "EXIF DateTimeOriginal is 2026:07:02 07:53:31 with OffsetTimeOriginal +01:00. The project owner supplies the postcode and confirms that Game Nation was closed. Photographer credit and a post URL for this photograph have not been supplied."
+  }
+}

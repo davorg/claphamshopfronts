@@ -1,0 +1,38 @@
+{
+  "original": "PXL_20261109_084111639.MP.jpg",
+  "original_sha256": "11bd3f20ba184774618fa47c2570a3a273ecc4e44c09918052296603f95e3572",
+  "taken_on": "2026-11-09",
+  "site": {
+    "site_code": "CHS0011",
+    "street_address": "16 Clapham Common South Side, London",
+    "postcode": "SW4 7AB",
+    "notes": "Address supplied by the project owner on 2026-11-09. Number 16 is visible on the adjoining door. The owner identifies the previous occupant as Brickwood Cafe, which closed on 1 or 2 November 2026. Camera GPS is not used as a verified coordinate of the premises."
+  },
+  "unit": {
+    "unit_code": "CHS0011-U01",
+    "label": "Shopfront at 16 Clapham Common South Side",
+    "frontage_notes": "Green-painted frontage with cream BREW & BARREL lettering and coffee, cutlery and cocktail symbols. A large window and glazed entrance show the cafe interior, with outdoor tables behind planted green barriers. valid_from records this configuration's first observation in the archive, not its construction or the business's opening."
+  },
+  "business": {
+    "name": "Brew & Barrel",
+    "normalised_name": "brew & barrel",
+    "type": "Cafe",
+    "is_chain": 0,
+    "website": null,
+    "notes": "The project owner reports that Brew & Barrel opened here on Friday 6 November 2026, succeeding Brickwood Cafe. The photograph shows the new business's signage and cafe interior. No official web profile or wider chain operation has been supplied or independently established; is_chain retains the default of 0."
+  },
+  "observation": {
+    "status": "occupied",
+    "name_as_displayed": "BREW & BARREL",
+    "confidence": "high",
+    "observer": null,
+    "notes": "The project owner confirms that Brew & Barrel opened on 2026-11-06, three days before this photograph. The new signage, lit interior and outdoor seating document the operating cafe. The opening date is owner-reported; this observation records the business at the photograph date."
+  },
+  "occupancy_notes": "Brew & Barrel first documented in the photographic archive on 2026-11-09. The owner's reported opening date of 2026-11-06 is retained as a public historical annotation; valid_from remains the first observation date. Brickwood Cafe reportedly closed on 1 or 2 November 2026. No earlier occupancy or vacant observation is invented, and neither possible closure day is selected as an exact date.",
+  "photo": {
+    "source_url": null,
+    "attribution": null,
+    "caption": "Brew & Barrel at 16 Clapham Common South Side, London SW4 7AB, photographed on 9 November 2026, three days after its reported opening. Cream lettering, a green frontage, outdoor tables and planted barriers mark the new cafe, which succeeded Brickwood Cafe.",
+    "notes": "EXIF DateTimeOriginal is 2026:11:09 08:41:11 with OffsetTimeOriginal +00:00. The project owner supplies the address, opening date and previous occupant's closure on 1 or 2 November 2026. The original, including its .MP filename, is retained unchanged. Photographer credit and a post URL for this photograph have not been supplied."
+  }
+}

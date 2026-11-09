@@ -1,0 +1,38 @@
+{
+  "original": "PXL_20261109_084147003.jpg",
+  "original_sha256": "33d2ab138207a9d319106d8e63ed5837e0c263af7417d9fdc812d736a611cc44",
+  "taken_on": "2026-11-09",
+  "site": {
+    "site_code": "CHS0009",
+    "street_address": "13 Clapham Common South Side, London",
+    "postcode": "SW4 7AD",
+    "notes": "Address supplied by the project owner on 2026-11-09. TSB's official closure list at https://www.tsb.co.uk/investors/our-branches.html lists its former Clapham branch at 12-13 South Side, Clapham, London SW4 7AD, closing on 2024-09-12. The owner's address of 13 is retained for the photographed frontage; the bank's historical address range does not by itself establish a split, merger or renumbering. Camera GPS is not used as a verified coordinate of the premises."
+  },
+  "unit": {
+    "unit_code": "CHS0009-U01",
+    "label": "Former TSB premises at 13 Clapham Common South Side",
+    "frontage_notes": "A blank white fascia above two large windows separated by dark stone pilasters. GAIL's branded window coverings advertise craft baking and its app. Cones and red-and-white barrier tape stand in front of the frontage. valid_from records this configuration's first observation in the archive, not its construction, the bank's closure or the bakery's opening."
+  },
+  "business": {
+    "name": "GAIL's",
+    "normalised_name": "gail's",
+    "type": "Bakery",
+    "is_chain": 1,
+    "website": "https://gails.com/",
+    "notes": "GAIL's branding and gails.com are visible on the window coverings. The brand operates multiple bakeries, listed at https://gails.com/pages/find-us (checked 2026-11-09). The project owner reports an opening planned for 20 December, interpreted as the upcoming 2026-12-20. This location-specific future date has not been independently confirmed. The photograph records a forthcoming bakery, not a trading GAIL's branch."
+  },
+  "observation": {
+    "status": "opening_soon",
+    "name_as_displayed": "GAIL's",
+    "confidence": "high",
+    "observer": null,
+    "notes": "GAIL's branded coverings and barriers document preparations for the bakery. The project owner identifies the former TSB location and reports a planned opening on 2026-12-20. opening_soon records the announced successor visible in the photograph, without claiming that it was trading on this date. The owner reports that TSB closed in September 2024; TSB's own list corroborates that month and specifies 2024-09-12."
+  },
+  "occupancy_notes": "Opening-soon state first documented on 2026-11-09. This observation date is not an opening, handover or work-start date. GAIL's is identified by the observation; the non-trading occupancy has no operating business association. TSB's historical closure is recorded as a sourced timeline annotation, without inventing an earlier occupied or vacant observation. The planned GAIL's opening is an unconfirmed future timeline annotation, not an actual occupancy start date.",
+  "photo": {
+    "source_url": null,
+    "attribution": null,
+    "caption": "The former TSB premises at 13 Clapham Common South Side, London SW4 7AD, photographed on 9 November 2026 while being prepared for GAIL's bakery. Branded window coverings, a blank fascia, cones and red-and-white barrier tape mark the work in progress; the bakery was not yet open.",
+    "notes": "EXIF DateTimeOriginal is 2026:11:09 08:41:47 with OffsetTimeOriginal +00:00. The project owner supplies the address, former TSB identity and planned GAIL's opening. The original is retained unchanged. Photographer credit and a post URL for this particular photograph have not been supplied."
+  }
+}

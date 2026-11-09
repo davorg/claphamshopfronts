@@ -1,0 +1,38 @@
+{
+  "original": "PXL_20261030_085632357.jpg",
+  "original_sha256": "f4d1363643ae57dac9ad867ebcc91eef7ab4fac96f7bdd77f5688e2fdf226281",
+  "taken_on": "2026-10-30",
+  "site": {
+    "site_code": "CHS0010",
+    "street_address": "74 Clapham High Street, London",
+    "postcode": "SW4 7UR",
+    "notes": "The project owner identifies this as the same location as the July Game Nation photograph and supplies postcode SW4 7UR. Number 74 and Clapham High Street are visible above the entrance."
+  },
+  "unit": {
+    "unit_code": "CHS0010-U01",
+    "label": "Shopfront at 74 Clapham High Street",
+    "frontage_notes": "The same frontage and central entrance now have black frames, a red-and-black RED NINE fascia, and branded window graphics advertising premium slots. This records a change of occupant and presentation, without evidence of a split or merger."
+  },
+  "business": {
+    "name": "Red Nine",
+    "normalised_name": "red nine",
+    "type": "Slots gaming venue",
+    "is_chain": 0,
+    "website": null,
+    "notes": "The project owner confirms that Red Nine had only just opened when photographed on 2026-10-30. The fascia reads RED NINE and PREMIUM SLOTS CASINO. The exact opening date and any relationship with the previous Game Nation operator have not been established. No wider chain operation or official web profile has been supplied or independently established; is_chain retains the default of 0. The venue category describes the advertised slots offering, not a verified regulatory licence classification."
+  },
+  "observation": {
+    "status": "occupied",
+    "name_as_displayed": "RED NINE",
+    "confidence": "high",
+    "observer": null,
+    "notes": "The project owner confirms that Red Nine had just opened by this photograph. Occupied records the trading business on this date, without asserting its exact opening day or that customers were being served at the EXIF time. The visible number 74 and matching frontage support retaining the existing unit."
+  },
+  "occupancy_notes": "Red Nine first documented trading here on 2026-10-30. The owner reports that it had recently opened, but the exact opening or handover day is unknown. The previous image establishes vacancy after Game Nation's closure on 2026-07-02. The intervening period is undetermined; valid_from is the new observation date, not an asserted opening date.",
+  "photo": {
+    "source_url": null,
+    "attribution": null,
+    "caption": "The newly opened Red Nine slots gaming venue at 74 Clapham High Street, London SW4 7UR, photographed on 30 October 2026. A red-and-black fascia and branded window graphics replace the blue Game Nation frontage and closure notices photographed in July. The exact opening day is unknown.",
+    "notes": "EXIF DateTimeOriginal is 2026:10:30 08:56:32 with OffsetTimeOriginal +00:00. The project owner supplies the postcode and confirms that Red Nine had just opened. Photographer credit and a post URL for this photograph have not been supplied."
+  }
+}
