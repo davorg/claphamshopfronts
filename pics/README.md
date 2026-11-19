@@ -17,6 +17,8 @@ The processed archive includes Pure Vintage and Tony Voyage at 7 Clapham High St
 
 Zakurah at 40-42 Clapham High Street is documented twice: before opening in April 2026 and trading in August, following its reported late-July opening. Both photographs belong to the same unit and appear together in its gallery.
 
+Common Pizza at 55-57 The Pavement is documented on 19 November 2026, following Megan's at the same location. The owner's Instagram reference for its earlier trading history is retained separately from the photograph's source metadata.
+
 ## Pilot importer
 
 The [Perl importer](../bin/ingest-photo.pl) takes reviewed metadata from `data/photos/`. It checks the original's SHA-256 hash and EXIF date with Image::ExifTool, enables SQLite foreign-key enforcement through DBIx::Class, creates or reuses the site and unit in a transaction, records the observation and photo, and generates two WebP copies with Image::Magick. Their longest edges are at most 1600 pixels and 640 pixels respectively; smaller images are not enlarged. The original is retained without resizing or changing its metadata.

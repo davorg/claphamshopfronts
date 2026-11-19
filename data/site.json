@@ -3,6 +3,18 @@
   "image_base": "/images/",
   "shopfronts": [
     {
+      "unit_code": "CHS0013-U01",
+      "reported_events": [
+        {
+          "date": "2026-10-12",
+          "title": "Common Pizza: reportedly open by this date",
+          "description": "The project owner interprets an Instagram post as indicating that Common Pizza was open here by 12 October 2026. We have not independently retrieved the post. This establishes a reported latest possible opening date, not the exact opening day. The owner identifies the previous occupant as Megan's and reports that both chains share the same ownership; Megan's final trading day and the changeover date are unknown.",
+          "source_url": "https://www.instagram.com/p/DeZ9nUsuPCR/",
+          "source_label": "Instagram post suggesting Common Pizza was already open"
+        }
+      ]
+    },
+    {
       "unit_code": "CHS0012-U01",
       "reported_events": [
         {

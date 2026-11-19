@@ -1,0 +1,38 @@
+{
+  "original": "PXL_20261119_101617691.MP.jpg",
+  "original_sha256": "554197179527712fdff33467fb40be83a82f0a076ba31850cec770cd63c249a7",
+  "taken_on": "2026-11-19",
+  "site": {
+    "site_code": "CHS0013",
+    "street_address": "55-57 The Pavement, London",
+    "postcode": "SW4 0JQ",
+    "notes": "Address and former Megan's identity supplied by the project owner on 2026-11-19. The photograph shows Common Pizza's frontage beside the Wingate Square street sign. The address range is treated as one photographed unit; no split, merger or renumbering is inferred. Camera GPS is not used as a verified coordinate of the premises."
+  },
+  "unit": {
+    "unit_code": "CHS0013-U01",
+    "label": "Shopfront at 55-57 The Pavement",
+    "frontage_notes": "Ground-floor restaurant in a modern brick building, with red COMMON PIZZA lettering on a pale fascia above dark-framed glazing. A red-painted corner entrance, potted plants and pavement menu boards are visible. valid_from records this configuration's first observation in the archive, not its construction, the predecessor's closure or the successor's opening."
+  },
+  "business": {
+    "name": "Common Pizza",
+    "normalised_name": "common pizza",
+    "type": "Pizza restaurant",
+    "is_chain": 1,
+    "website": null,
+    "notes": "The project owner identifies Common Pizza as a chain which has taken over the former Megan's location, and reports that both chains are owned by the same company. The parent company has not been named or independently verified, so no separate ownership relationship is inferred. The owner interprets https://www.instagram.com/p/DeZ9nUsuPCR/ as indicating this location was open by 12 October, interpreted as 2026-10-12 in the context of the November 2026 photograph. The post could not be independently retrieved on 2026-11-19, and neither an exact opening day nor Megan's final trading day is established."
+  },
+  "observation": {
+    "status": "occupied",
+    "name_as_displayed": "COMMON PIZZA",
+    "confidence": "high",
+    "observer": null,
+    "notes": "Common Pizza signage and pavement menu boards document the successor restaurant. The project owner identifies it as the operating business and supplies an Instagram post suggesting it was open by 12 October 2026. Occupied records the trading occupant at the photograph date, without asserting that customers were being served at the EXIF time or treating the post date as the opening date."
+  },
+  "occupancy_notes": "Common Pizza first documented in the photographic archive on 2026-11-19. The owner's interpretation that it was open by 2026-10-12 is retained as a public reported historical annotation; valid_from remains the first observation date. The former Megan's identity and reported shared ownership do not establish the closure, handover or rebranding date, and no earlier occupied or vacant observation is invented.",
+  "photo": {
+    "source_url": null,
+    "attribution": null,
+    "caption": "Common Pizza at 55-57 The Pavement, London SW4 0JQ, photographed on 19 November 2026. Red lettering on a pale fascia marks the restaurant at the former Megan's location, beside Wingate Square. The project owner reports that both chains share the same ownership.",
+    "notes": "EXIF DateTimeOriginal is 2026:11:19 10:16:17 with OffsetTimeOriginal +00:00. The project owner supplies the address, predecessor, shared ownership and Instagram reference for the earlier trading history. That post is historical evidence about the business, not the source of this photograph. The original, including its .MP filename, is retained unchanged. Photographer credit and a post URL for this particular photograph have not been supplied."
+  }
+}
