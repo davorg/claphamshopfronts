@@ -19,6 +19,8 @@ Zakurah at 40-42 Clapham High Street is documented twice: before opening in Apri
 
 Common Pizza at 55-57 The Pavement is documented on 19 November 2026, following Megan's at the same location. The owner's Instagram reference for its earlier trading history is retained separately from the photograph's source metadata.
 
+The closed Greggs at 166 Clapham High Street is documented on 20 November 2026. Its reported last trading day of 26 September is retained as historical information separately from the photograph's observation date.
+
 ## Pilot importer
 
 The [Perl importer](../bin/ingest-photo.pl) takes reviewed metadata from `data/photos/`. It checks the original's SHA-256 hash and EXIF date with Image::ExifTool, enables SQLite foreign-key enforcement through DBIx::Class, creates or reuses the site and unit in a transaction, records the observation and photo, and generates two WebP copies with Image::Magick. Their longest edges are at most 1600 pixels and 640 pixels respectively; smaller images are not enlarged. The original is retained without resizing or changing its metadata.

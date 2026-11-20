@@ -3,6 +3,16 @@
   "image_base": "/images/",
   "shopfronts": [
     {
+      "unit_code": "CHS0014-U01",
+      "reported_events": [
+        {
+          "date": "2026-09-26",
+          "title": "Greggs: reported final trading day",
+          "description": "The project photographer reports that a notice in this branch's window gives 26 September as its last trading day, interpreted as 26 September 2026. The shutter obscures the complete notice in the photograph, so the date has not been independently transcribed. The photograph taken on 20 November documents the premises after closure."
+        }
+      ]
+    },
+    {
       "unit_code": "CHS0013-U01",
       "reported_events": [
         {

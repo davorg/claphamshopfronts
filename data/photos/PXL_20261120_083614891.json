@@ -1,0 +1,38 @@
+{
+  "original": "PXL_20261120_083614891.jpg",
+  "original_sha256": "bca3f6e33dbd9c2e753bed4dfcf6947f5c81af620ceb30e6a973c518cd2633fa",
+  "taken_on": "2026-11-20",
+  "site": {
+    "site_code": "CHS0014",
+    "street_address": "166 Clapham High Street, London",
+    "postcode": "SW4 7UG",
+    "notes": "Address supplied by the project owner on 2026-11-20. The owner confirms this Greggs branch has closed and reports a window notice giving 26 September as its last day. The year is interpreted as 2026 in the context of today's photograph. Camera GPS is not used as a verified coordinate of the premises."
+  },
+  "unit": {
+    "unit_code": "CHS0014-U01",
+    "label": "Shopfront at 166 Clapham High Street",
+    "frontage_notes": "Blue GREGGS fascia with white lettering and the yellow four-square logo above a dark grey frontage and a closed perforated roller shutter. A projecting Greggs sign remains to the right. valid_from records this configuration's first observation in the archive, not its construction or the branch's closure."
+  },
+  "business": {
+    "name": "Greggs",
+    "normalised_name": "greggs",
+    "type": "Bakery",
+    "is_chain": 1,
+    "website": null,
+    "notes": "The national bakery chain is identified by its retained GREGGS fascia and projecting sign. The project owner confirms that the branch at 166 Clapham High Street has closed, and reports that a window notice gives its last day as 26 September, interpreted as 2026-09-26. The shutter obscures the notice, so the complete date has not been independently transcribed from the photograph. This is a branch closure, not a claim about the chain as a whole."
+  },
+  "observation": {
+    "status": "vacant",
+    "name_as_displayed": "GREGGS",
+    "confidence": "high",
+    "observer": null,
+    "notes": "The project owner confirms permanent closure of this branch. Greggs signage remains above the closed roller shutter. Vacancy is based on the owner's confirmation and account of the closure notice, not on the shutter alone. The reported final trading day is 2026-09-26; the photograph documents the premises on 2026-11-20. No successor business is established."
+  },
+  "occupancy_notes": "Vacancy first documented in the photographic archive on 2026-11-20. The reported last trading day of 2026-09-26 is retained as a separate historical annotation, without backdating this vacant observation or inventing an earlier occupied period. The vacant occupancy has no operating business association; the observation identifies Greggs as the former occupant.",
+  "photo": {
+    "source_url": null,
+    "attribution": null,
+    "caption": "The closed Greggs at 166 Clapham High Street, London SW4 7UG, photographed on 20 November 2026. Its blue fascia and projecting sign remain above the closed roller shutter. The project photographer reports that a window notice gives 26 September 2026 as the branch's last trading day.",
+    "notes": "EXIF DateTimeOriginal is 2026:11:20 08:36:14 with OffsetTimeOriginal +00:00. The project owner supplies the address, confirms closure and reports the window notice's final trading date. The complete date is obscured by the shutter in this photograph and has not been independently transcribed. The original is retained unchanged. Photographer credit and a post URL for this particular photograph have not been supplied."
+  }
+}
