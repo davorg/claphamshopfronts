@@ -20,6 +20,12 @@ Finished paintings are in `docs/images/watercolours/`. Each has a full-size WebP
 
 See [the artwork notes](artwork/README.md) for individual image links, source photographs, and the exact imagegen prompts.
 
+The favicon reuses the header's shopfront drawing in wine on a paper background, with thicker lines for small sizes. [`docs/favicon.svg`](docs/favicon.svg) is the source; [`docs/favicon.ico`](docs/favicon.ico) contains 16, 32 and 48 pixel fallbacks. Regenerate the ICO after editing the SVG:
+
+```sh
+magick -background none -density 384 docs/favicon.svg -define icon:auto-resize=48,32,16 docs/favicon.ico
+```
+
 The original Clapham High Street sign photograph used as the project's social avatar is [`docs/images/clapham-high-street-sign.jpg`](docs/images/clapham-high-street-sign.jpg). It is a branding asset, separate from the shopfront photo archive.
 
 ## Photograph storage

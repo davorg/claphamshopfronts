@@ -12,6 +12,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f3e9">
+  <link rel="icon" href="[% page.prefix | html %]favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="[% page.prefix | html %]favicon.svg" type="image/svg+xml" sizes="any">
 [% page.seo.tags %]
 [% page.seo.json_ld_wrapped %]
   <link rel="preconnect" href="https://fonts.googleapis.com">
