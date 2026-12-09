@@ -21,6 +21,10 @@ Common Pizza at 55-57 The Pavement is documented on 19 November 2026, following 
 
 The closed Greggs at 166 Clapham High Street is documented on 20 November 2026. Its reported last trading day of 26 September is retained as historical information separately from the photograph's observation date.
 
+A temporary Christmas tree shop at the former Fruit & More premises, 86-90 Clapham High Street, is documented on 29 November 2026. The new photo shares the existing unit page and carousel with the vacant April frontage; no seasonal closing date is assumed.
+
+The former NatWest bank at 145 Clapham High Street is documented vacant on 3 April 2026 and in use for seasonal Christmas tree sales on 29 November. Both photos share the same unit page and carousel. The announced bank closure date of 26 April 2023 is recorded separately from the observations. The seasonal seller is not assumed to be the same operator as the tree shop at the former Fruit & More premises.
+
 ## Pilot importer
 
 The [Perl importer](../bin/ingest-photo.pl) takes reviewed metadata from `data/photos/`. It checks the original's SHA-256 hash and EXIF date with Image::ExifTool, enables SQLite foreign-key enforcement through DBIx::Class, creates or reuses the site and unit in a transaction, records the observation and photo, and generates two WebP copies with Image::Magick. Their longest edges are at most 1600 pixels and 640 pixels respectively; smaller images are not enlarged. The original is retained without resizing or changing its metadata.

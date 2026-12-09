@@ -1,0 +1,38 @@
+{
+  "original": "PXL_20260403_070718103.jpg",
+  "original_sha256": "bc37d2508427125177f711974c1a30e094df85fbd7a1a23b04ff97399b79dab0",
+  "taken_on": "2026-04-03",
+  "site": {
+    "site_code": "CHS0015",
+    "street_address": "145 Clapham High Street, London",
+    "postcode": "SW4 7SZ",
+    "notes": "Address and former NatWest identity supplied by the project owner on 2026-12-09. Number 145 and Clapham High Street are visible above the entrance. The owner supplies a MyLondon report giving 26 April 2023 as the branch closure date; a contemporary MoneySavingExpert closure list corroborates this date and address. Camera GPS is not used as a verified coordinate of the premises."
+  },
+  "unit": {
+    "unit_code": "CHS0015-U01",
+    "label": "Shopfront at 145 Clapham High Street",
+    "frontage_notes": "Stone bank frontage with pilasters, a balustraded parapet and an arched surround over the entrance marked 145 CLAPHAM HIGH STREET. The entrance is boarded and graffitied in this photograph. valid_from records this configuration's first observation in the archive, not its construction or the bank's closure."
+  },
+  "business": {
+    "name": "NatWest",
+    "normalised_name": "natwest",
+    "type": "Bank",
+    "is_chain": 1,
+    "website": null,
+    "notes": "The project owner identifies the former NatWest branch and gives its closure date as 2023-04-26, citing https://www.mylondon.news/news/local-news/natwest-shut-23-more-branches-26077696 . The MyLondon article could not be retrieved on 2026-12-09. An indexed contemporary MoneySavingExpert closure table at https://www.moneysavingexpert.com/news/2023/january/natwest-bank-branch-closures/ also lists 145 Clapham High Street SW4 7SZ with closure date 26/04/2023. This concerns the branch, not closure of the wider bank."
+  },
+  "observation": {
+    "status": "vacant",
+    "name_as_displayed": null,
+    "confidence": "high",
+    "observer": null,
+    "notes": "The project owner identifies this as the former NatWest site. The boarded, graffitied entrance and disused frontage document vacancy after the bank's closure. The former business is identified from the owner's account, not from a current trading sign. The historical closure date is recorded separately from this April 2026 observation."
+  },
+  "occupancy_notes": "Vacancy first documented in the photographic archive on 2026-04-03, following NatWest's closure. The announced branch closure date of 2023-04-26 is retained as a separate historical annotation, without backdating this observation or inventing an earlier occupied period. The vacant occupancy has no operating business association; the observation identifies NatWest as the former occupant.",
+  "photo": {
+    "source_url": null,
+    "attribution": null,
+    "caption": "The former NatWest bank at 145 Clapham High Street, London SW4 7SZ, photographed vacant on 3 April 2026. Its stone frontage and arched entrance remain, with the doorway boarded and covered in graffiti. Contemporary closure lists give 26 April 2023 as the branch's closure date.",
+    "notes": "EXIF DateTimeOriginal is 2026:04:03 08:07:18 with OffsetTimeOriginal +01:00; the filename reflects the UTC time. The project owner supplies the address, former occupant and MyLondon closure reference. The original is retained unchanged. Photographer credit and a post URL for this particular photograph have not been supplied."
+  }
+}

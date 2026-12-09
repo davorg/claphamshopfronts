@@ -1,0 +1,38 @@
+{
+  "original": "PXL_20261129_131550446.MP.jpg",
+  "original_sha256": "fc96b2d0aa2870fe3d63ecc1134ede462c62f0fdc2ecc3f10e3a387a64e40ab4",
+  "taken_on": "2026-11-29",
+  "site": {
+    "site_code": "CHS0005",
+    "street_address": "86-90 Clapham High Street, London",
+    "postcode": "SW4 7UL",
+    "notes": "The project owner identifies this as the former Fruit & More premises, whose address was previously supplied as 86-90 Clapham High Street, London SW4 7UL. The new photograph is associated with the existing site and unit. Camera GPS is not used as a verified coordinate of the premises."
+  },
+  "unit": {
+    "unit_code": "CHS0005-U01",
+    "label": "Shopfront at 86-90 Clapham High Street",
+    "frontage_notes": "The former Fruit & More frontage now carries a light blue NON DROP CHRISTMAS TREES banner. Trees are displayed outside the open frontage beneath scaffolding. The owner identifies a temporary shop at the same location; no split or merger of the unit is established."
+  },
+  "business": {
+    "name": "Christmas tree shop",
+    "normalised_name": "christmas tree shop at 86-90 clapham high street",
+    "type": "Christmas tree retailer",
+    "is_chain": 0,
+    "website": null,
+    "notes": "A descriptive name for the temporary Christmas tree shop identified by the project owner on 2026-12-09. No operator or trading name has been supplied or established. The banner reads NON DROP CHRISTMAS TREES and states that every tree sold helps generate funds for the Chartwell Cancer Trust. That fundraising statement does not establish that the charity operates the shop. No wider chain operation has been established; is_chain retains the default of 0. The address-specific normalised name avoids identifying unrelated seasonal sellers as the same business. Exact opening and closing dates are unknown."
+  },
+  "observation": {
+    "status": "occupied",
+    "name_as_displayed": "NON DROP CHRISTMAS TREES",
+    "confidence": "high",
+    "observer": null,
+    "notes": "The project owner identifies a temporary Christmas tree shop taking over the former Fruit & More location. Trees displayed outside the open frontage and the sales banner support an occupied retail observation on 2026-11-29. The retained premises and scaffolding identify the same unit photographed vacant in April. Temporary describes the reported seasonal use, not a known end date."
+  },
+  "occupancy_notes": "Temporary Christmas tree sales first documented here on 2026-11-29. The earlier vacant state after Fruit & More's closure was last photographed on 2026-04-03. The intervening period and the actual opening or handover date are unknown. valid_from is this observation date; valid_to remains unset because no final trading day is established. Seasonal use alone does not justify inventing a closure date.",
+  "photo": {
+    "source_url": null,
+    "attribution": null,
+    "caption": "A temporary Christmas tree shop at the former Fruit & More premises, 86-90 Clapham High Street, London SW4 7UL, photographed on 29 November 2026. Trees stand outside the open frontage beneath scaffolding and a banner advertising non-drop Christmas trees and fundraising for the Chartwell Cancer Trust.",
+    "notes": "EXIF DateTimeOriginal is 2026:11:29 13:15:50 with OffsetTimeOriginal +00:00. On 2026-12-09 the project owner identifies this as a temporary Christmas tree shop at the old Fruit & More site. The original, including its .MP filename, is retained unchanged. Photographer credit and a post URL for this photograph have not been supplied."
+  }
+}

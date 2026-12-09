@@ -3,6 +3,18 @@
   "image_base": "/images/",
   "shopfronts": [
     {
+      "unit_code": "CHS0015-U01",
+      "sourced_events": [
+        {
+          "date": "2023-04-26",
+          "title": "NatWest: announced branch closure",
+          "description": "Contemporary closure lists give 26 April 2023 as the closure date for NatWest at 145 Clapham High Street, SW4 7SZ. MoneySavingExpert's January 2023 list corroborates the MyLondon report supplied by the project owner. This is the announced historical closure date; the first photograph in this archive records the vacant former bank in April 2026.",
+          "source_url": "https://www.moneysavingexpert.com/news/2023/january/natwest-bank-branch-closures/",
+          "source_label": "MoneySavingExpert's contemporary NatWest closure list"
+        }
+      ]
+    },
+    {
       "unit_code": "CHS0014-U01",
       "reported_events": [
         {
