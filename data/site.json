@@ -3,6 +3,16 @@
   "image_base": "/images/",
   "shopfronts": [
     {
+      "unit_code": "CHS0016-U01",
+      "reported_events": [
+        {
+          "date": "2023-06",
+          "title": "International Alert: reported departure",
+          "description": "The project owner believes International Alert vacated these offices during the first half of June 2023 and reports that the building has remained unused since. The exact departure day is unknown; this concerns the organisation leaving these premises, not the organisation closing."
+        }
+      ]
+    },
+    {
       "unit_code": "CHS0015-U01",
       "sourced_events": [
         {

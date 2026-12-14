@@ -25,6 +25,8 @@ A temporary Christmas tree shop at the former Fruit & More premises, 86-90 Claph
 
 The former NatWest bank at 145 Clapham High Street is documented vacant on 3 April 2026 and in use for seasonal Christmas tree sales on 29 November. Both photos share the same unit page and carousel. The announced bank closure date of 26 April 2023 is recorded separately from the observations. The seasonal seller is not assumed to be the same operator as the tree shop at the former Fruit & More premises.
 
+The former International Alert offices at 346 Clapham Road are documented vacant on 10 December 2026. The owner's reported departure window in the first half of June 2023 and continued disuse are retained as historical information separately from the photograph's observation date.
+
 ## Pilot importer
 
 The [Perl importer](../bin/ingest-photo.pl) takes reviewed metadata from `data/photos/`. It checks the original's SHA-256 hash and EXIF date with Image::ExifTool, enables SQLite foreign-key enforcement through DBIx::Class, creates or reuses the site and unit in a transaction, records the observation and photo, and generates two WebP copies with Image::Magick. Their longest edges are at most 1600 pixels and 640 pixels respectively; smaller images are not enlarged. The original is retained without resizing or changing its metadata.

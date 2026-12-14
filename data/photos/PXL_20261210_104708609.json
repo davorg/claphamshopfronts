@@ -1,0 +1,38 @@
+{
+  "original": "PXL_20261210_104708609.jpg",
+  "original_sha256": "fc0d58809c7c758cfae2ed58159d3e39d2fd7fd505e51691fc6d4b405664edeb",
+  "taken_on": "2026-12-10",
+  "site": {
+    "site_code": "CHS0016",
+    "street_address": "346 Clapham Road, London",
+    "postcode": "SW9 9AP",
+    "notes": "Address and former International Alert occupancy supplied by the project owner on 2026-12-14. The owner believes the organisation vacated during the first half of June 2023 and reports that the building has remained unused since. This continuous vacancy is an owner report, not an uninterrupted sequence of photographic observations. Camera GPS is not used as a verified coordinate of the premises."
+  },
+  "unit": {
+    "unit_code": "CHS0016-U01",
+    "label": "Premises at 346 Clapham Road",
+    "frontage_notes": "Corner office building with long bands of windows, retained international alert lettering and the slogan Peace is within our power. Ground-floor windows are boarded and covered in graffiti and posters, with further graffiti around the roofline. The photographed building frontage is recorded as one unit; no internal subdivision, split or merger is established. valid_from records its first observation in the archive, not its construction or the organisation's departure."
+  },
+  "business": {
+    "name": "International Alert",
+    "normalised_name": "international alert",
+    "type": "Offices",
+    "is_chain": 0,
+    "website": null,
+    "notes": "The project owner identifies these as International Alert's former offices, and the organisation's name and slogan remain on the building. The owner believes it vacated sometime in the first half of June 2023; the exact departure day and any relocation address have not been established. This records departure from these premises, not closure of the organisation. No official web profile has been supplied or verified; is_chain retains the default of 0."
+  },
+  "observation": {
+    "status": "vacant",
+    "name_as_displayed": "international alert",
+    "confidence": "high",
+    "observer": null,
+    "notes": "The project owner reports that the building has remained unused since International Alert left in the first half of June 2023. The photograph documents retained signage, boarded ground-floor windows, posters and extensive graffiti. Vacancy is based on the owner's account together with the photographed condition, not on signage or graffiti alone. The departure date remains approximate and the photograph does not independently establish the entire preceding period of disuse."
+  },
+  "occupancy_notes": "Vacancy first documented in the photographic archive on 2026-12-10. The owner's tentative departure window in the first half of June 2023 and report of continued disuse are retained as a separate historical annotation. valid_from remains the observation date; no earlier occupied period or precisely dated start of vacancy is invented. The vacant occupancy has no operating business association; the observation identifies International Alert as the former occupant.",
+  "photo": {
+    "source_url": null,
+    "attribution": null,
+    "caption": "The former International Alert offices at 346 Clapham Road, London SW9 9AP, photographed vacant on 10 December 2026. The organisation's name and Peace is within our power slogan remain above boarded ground-floor windows covered in graffiti and posters, with further graffiti along the roofline.",
+    "notes": "EXIF DateTimeOriginal is 2026:12:10 10:47:08 with OffsetTimeOriginal +00:00. On 2026-12-14 the project owner supplies the address, reports an apparent departure in the first half of June 2023 and says the building has been unused since. The original is retained unchanged. Photographer credit and a post URL for this particular photograph have not been supplied."
+  }
+}
